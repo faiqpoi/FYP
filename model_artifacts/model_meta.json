@@ -1,0 +1,49 @@
+{
+  "best_model_name": "Logistic Regression",
+  "feature_cols": [
+    "project_budget",
+    "actual_cost",
+    "budget_variance",
+    "worker_count",
+    "equipment_utilization",
+    "safety_incidents",
+    "material_delay_days",
+    "weather_delay_days",
+    "completion_percentage",
+    "project_duration_days"
+  ],
+  "classes": [
+    "High",
+    "Low",
+    "Medium"
+  ],
+  "metrics": {
+    "Logistic Regression": {
+      "accuracy": 0.709,
+      "precision": 0.7182734425466841,
+      "recall": 0.6374675472961439,
+      "f1": 0.6668579644963909,
+      "auc": 0.8454103210925498,
+      "cv_f1_mean": 0.6456517756246056,
+      "cv_f1_std": 0.017809088984727817
+    },
+    "Random Forest": {
+      "accuracy": 0.69,
+      "precision": 0.6962153425916603,
+      "recall": 0.5952068975674368,
+      "f1": 0.6249470564038011,
+      "auc": 0.8355796867547416,
+      "cv_f1_mean": 0.6100019385894915,
+      "cv_f1_std": 0.015401178272021232
+    },
+    "XGBoost": {
+      "accuracy": 0.696,
+      "precision": 0.679594989019197,
+      "recall": 0.617938201373521,
+      "f1": 0.6408256157753863,
+      "auc": 0.8363295368031208,
+      "cv_f1_mean": 0.6220579172819107,
+      "cv_f1_std": 0.008704715555953367
+    }
+  }
+}
