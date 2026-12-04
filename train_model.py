@@ -22,7 +22,8 @@ from sklearn.metrics import (accuracy_score, precision_score, recall_score,
                              classification_report, ConfusionMatrixDisplay)
 
 # ── 1. Load data ───────────────────────────────────────────────────────────────
-DATA = "C:/Users/ahmad/OneDrive - Universiti Teknologi MARA/Documents/DEGREE SEM 6/FYP/Dashboard/construction_projects_github.csv"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+DATA = os.path.join(BASE_DIR, "construction_projects_github.csv")
 df = pd.read_csv(DATA)
 print(f"Shape: {df.shape}")
 print(df.dtypes)
@@ -114,7 +115,7 @@ best      = results[best_name]
 print(f"\n★ Best model: {best_name}  (F1={best['f1']:.4f}, AUC={best['auc']:.4f})")
 
 # ── 6. Save artifacts ──────────────────────────────────────────────────────────
-ARTIFACT_DIR = "C:/Users/ahmad/OneDrive - Universiti Teknologi MARA/Documents/DEGREE SEM 6/FYP/Dashboard/model_artifacts"
+ARTIFACT_DIR = os.path.join(BASE_DIR, "model_artifacts")
 os.makedirs(ARTIFACT_DIR, exist_ok=True)
 
 with open(f'{ARTIFACT_DIR}/best_model.pkl', 'wb') as f:

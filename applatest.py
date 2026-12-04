@@ -25,8 +25,9 @@ st.set_page_config(
 )
 
 # ── Paths ──────────────────────────────────────────────────────────────────────
-ARTIFACT_DIR = "C:/Users/ahmad/OneDrive - Universiti Teknologi MARA/Documents/DEGREE SEM 6/FYP/Dashboard/model_artifacts"
-DATA_PATH    = "C:/Users/ahmad/OneDrive - Universiti Teknologi MARA/Documents/DEGREE SEM 6/FYP/Dashboard/construction_projects_github.csv"
+_BASE_DIR    = os.path.dirname(os.path.abspath(__file__))
+ARTIFACT_DIR = os.path.join(_BASE_DIR, "model_artifacts")
+DATA_PATH    = os.path.join(_BASE_DIR, "construction_projects_github.csv")
 
 FEATURE_COLS = [
     'project_budget', 'actual_cost', 'budget_variance',
